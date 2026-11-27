@@ -4,6 +4,11 @@ set -euo pipefail
 
 cd "$(dirname "$0")/../.."
 
+if [ ! -f server/.env ] || ! docker container inspect orbis_server_db >/dev/null 2>&1; then
+  echo "❌ Setup hasn't run yet on this machine. Run: pnpm run setup" >&2
+  exit 1
+fi
+
 apps=(web mobile desktop server)
 labels=(Web Mobile Desktop "Server (always on)")
 checked=(0 0 0 1)
