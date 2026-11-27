@@ -1,0 +1,101 @@
+{
+  "tag": "v0.137.4",
+  "releasedAt": "2026-11-27T01:48:28.365Z",
+  "checkedAt": "2026-11-27T01:35:45.347Z",
+  "apps": {
+    "server": {
+      "previous": "c95e29dd2a88a4873adeaac96ff4c1374b048b26",
+      "commit": "10b32e1b499307c98d5ddd0051555048f024b3ce",
+      "checkedCommit": "10b32e1b499307c98d5ddd0051555048f024b3ce",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "1287 passed, 1287 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit -p tsconfig.json",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint {src,apps,libs,test}/**/*.ts",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "web": {
+      "previous": "8563f580f3a96e1c65e394ee1a5453b723a06a34",
+      "commit": "9a0b879d34213421b97485efc33b8c71d7c2fa9e",
+      "checkedCommit": "41f28c228d4c5a439877816fbd143c827feccd13",
+      "checks": [
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "mobile": {
+      "previous": "3ac888dc77362a88cc3455ae978ff2bb66109b0f",
+      "commit": "3ac888dc77362a88cc3455ae978ff2bb66109b0f",
+      "checkedCommit": "3ac888dc77362a88cc3455ae978ff2bb66109b0f",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "256 passed, 256 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx expo lint",
+          "passed": true
+        }
+      ],
+      "deploy": "nothing-new"
+    },
+    "desktop": {
+      "previous": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "commit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checkedCommit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checks": [],
+      "deploy": "nothing-new"
+    }
+  },
+  "commits": [
+    {
+      "repo": "web",
+      "commit": "41f28c228d4c5a439877816fbd143c827feccd13",
+      "message": "⬆️ Upgrade Next.js to 16.4.6 and enable security agent upgrades"
+    },
+    {
+      "repo": "server",
+      "commit": "10b32e1b499307c98d5ddd0051555048f024b3ce",
+      "message": "✅ Raise Discord ticket image test timeouts to 30 seconds"
+    }
+  ],
+  "fixRounds": [
+    {
+      "round": 1,
+      "agent": "Claude",
+      "failed": [
+        "server tests"
+      ]
+    }
+  ]
+}
