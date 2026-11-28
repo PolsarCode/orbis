@@ -1,0 +1,93 @@
+{
+  "tag": "v0.138.0",
+  "releasedAt": "2026-11-28T22:48:10.596Z",
+  "checkedAt": "2026-11-28T22:24:23.242Z",
+  "apps": {
+    "server": {
+      "previous": "10b32e1b499307c98d5ddd0051555048f024b3ce",
+      "commit": "1c07b1327b9ae5af1e7eed713c82a404060241b9",
+      "checkedCommit": "1c07b1327b9ae5af1e7eed713c82a404060241b9",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "1290 passed, 1290 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit -p tsconfig.json",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint {src,apps,libs,test}/**/*.ts",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "web": {
+      "previous": "82ae1abbac8fc3e7e456ab800c7dfd29ab7e9270",
+      "commit": "b3ec0f6d09c8b6b9f57297879ffb842e8d300f83",
+      "checkedCommit": "600e463780b1e32b51d938b9310c0c44949d75fc",
+      "checks": [
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "mobile": {
+      "previous": "3ac888dc77362a88cc3455ae978ff2bb66109b0f",
+      "commit": "3ac888dc77362a88cc3455ae978ff2bb66109b0f",
+      "checkedCommit": "3ac888dc77362a88cc3455ae978ff2bb66109b0f",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "256 passed, 256 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx expo lint",
+          "passed": true
+        }
+      ],
+      "deploy": "nothing-new"
+    },
+    "desktop": {
+      "previous": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "commit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checkedCommit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checks": [],
+      "deploy": "nothing-new"
+    }
+  },
+  "commits": [
+    {
+      "repo": "server",
+      "commit": "1c07b1327b9ae5af1e7eed713c82a404060241b9",
+      "message": "✨ Track when the notification bell was opened and count unseen ones"
+    },
+    {
+      "repo": "web",
+      "commit": "600e463780b1e32b51d938b9310c0c44949d75fc",
+      "message": "✨ Show unseen notification count on bell and clear it when opened"
+    }
+  ],
+  "fixRounds": []
+}
