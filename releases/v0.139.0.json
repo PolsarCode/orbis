@@ -1,0 +1,98 @@
+{
+  "tag": "v0.139.0",
+  "releasedAt": "2026-12-23T22:30:24.689Z",
+  "checkedAt": "2026-12-23T22:20:42.040Z",
+  "apps": {
+    "server": {
+      "previous": "1c07b1327b9ae5af1e7eed713c82a404060241b9",
+      "commit": "5393475accfc1912147465ccdd6b8b01384d0fd5",
+      "checkedCommit": "5393475accfc1912147465ccdd6b8b01384d0fd5",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "1329 passed, 1329 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit -p tsconfig.json",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint {src,apps,libs,test}/**/*.ts",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "web": {
+      "previous": "b3ec0f6d09c8b6b9f57297879ffb842e8d300f83",
+      "commit": "8e21c08d53999fbf3eb7cc6ea977926f0fb504e2",
+      "checkedCommit": "f9e94f75aee2065d4de2c925e5aee5880ab31121",
+      "checks": [
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "mobile": {
+      "previous": "3ac888dc77362a88cc3455ae978ff2bb66109b0f",
+      "commit": "f1a07fd8896e57109f4b080c9235f44b1091d298",
+      "checkedCommit": "f1a07fd8896e57109f4b080c9235f44b1091d298",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "257 passed, 257 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx expo lint",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "desktop": {
+      "previous": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "commit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checkedCommit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checks": [],
+      "deploy": "nothing-new"
+    }
+  },
+  "commits": [
+    {
+      "repo": "server",
+      "commit": "5393475accfc1912147465ccdd6b8b01384d0fd5",
+      "message": "✨ Load games, lists, and charts from IGDB and store them locally"
+    },
+    {
+      "repo": "web",
+      "commit": "f9e94f75aee2065d4de2c925e5aee5880ab31121",
+      "message": "✨ Add IGDB attribution link to game profiles"
+    },
+    {
+      "repo": "mobile",
+      "commit": "f1a07fd8896e57109f4b080c9235f44b1091d298",
+      "message": "✨ Credit IGDB with a link on game discussion pages"
+    }
+  ],
+  "fixRounds": []
+}
