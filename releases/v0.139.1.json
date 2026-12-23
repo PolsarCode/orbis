@@ -1,0 +1,98 @@
+{
+  "tag": "v0.139.1",
+  "releasedAt": "2026-12-23T23:06:50.658Z",
+  "checkedAt": "2026-12-23T23:03:11.274Z",
+  "apps": {
+    "server": {
+      "previous": "5393475accfc1912147465ccdd6b8b01384d0fd5",
+      "commit": "5f6e6ac875666ae0eb6243889a64efa16798909e",
+      "checkedCommit": "5f6e6ac875666ae0eb6243889a64efa16798909e",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "1288 passed, 1288 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit -p tsconfig.json",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint {src,apps,libs,test}/**/*.ts",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "web": {
+      "previous": "8e21c08d53999fbf3eb7cc6ea977926f0fb504e2",
+      "commit": "eb1adc3a88b3dda0dd8a83cf573b25d3f36d4a2b",
+      "checkedCommit": "eb1adc3a88b3dda0dd8a83cf573b25d3f36d4a2b",
+      "checks": [
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "mobile": {
+      "previous": "f1a07fd8896e57109f4b080c9235f44b1091d298",
+      "commit": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "checkedCommit": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "255 passed, 255 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx expo lint",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "desktop": {
+      "previous": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "commit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checkedCommit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checks": [],
+      "deploy": "nothing-new"
+    }
+  },
+  "commits": [
+    {
+      "repo": "server",
+      "commit": "5f6e6ac875666ae0eb6243889a64efa16798909e",
+      "message": "🔥 Remove anime and manga so the library only tracks games"
+    },
+    {
+      "repo": "web",
+      "commit": "eb1adc3a88b3dda0dd8a83cf573b25d3f36d4a2b",
+      "message": "🔥 Remove anime and manga to focus Orbis on games"
+    },
+    {
+      "repo": "mobile",
+      "commit": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "message": "🔥 Remove anime and manga support to make the library games-only"
+    }
+  ],
+  "fixRounds": []
+}
