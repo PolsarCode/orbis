@@ -1,0 +1,82 @@
+{
+  "tag": "v0.140.0",
+  "releasedAt": "2026-12-26T01:51:31.513Z",
+  "checkedAt": "2026-12-26T01:44:39.294Z",
+  "apps": {
+    "server": {
+      "previous": "5f6e6ac875666ae0eb6243889a64efa16798909e",
+      "commit": "d958b82d1908bc942e7f4fe276439a7fadb92e8f",
+      "checkedCommit": "d958b82d1908bc942e7f4fe276439a7fadb92e8f",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "1366 passed, 1366 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit -p tsconfig.json",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint {src,apps,libs,test}/**/*.ts",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "web": {
+      "previous": "eb1adc3a88b3dda0dd8a83cf573b25d3f36d4a2b",
+      "commit": "4c1b4180dc1e06a75e6d3549ef2b87e0a8c23dc8",
+      "checkedCommit": "ea296929603c0fc0358b98af61e4188dd33d7520",
+      "checks": [
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "mobile": {
+      "previous": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "commit": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "checkedCommit": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "255 passed, 255 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx expo lint",
+          "passed": true
+        }
+      ],
+      "deploy": "nothing-new"
+    },
+    "desktop": {
+      "previous": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "commit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checkedCommit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checks": [],
+      "deploy": "nothing-new"
+    }
+  },
+  "commits": [],
+  "fixRounds": []
+}
