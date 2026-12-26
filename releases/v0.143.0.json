@@ -1,0 +1,93 @@
+{
+  "tag": "v0.143.0",
+  "releasedAt": "2026-12-26T04:00:03.956Z",
+  "checkedAt": "2026-12-26T03:55:36.371Z",
+  "apps": {
+    "server": {
+      "previous": "975b60dc0f24551f42604ae63b5fcb31d1e3d895",
+      "commit": "6bf9a2d84b1f866c0b4cfc61f867c31ca7865216",
+      "checkedCommit": "6bf9a2d84b1f866c0b4cfc61f867c31ca7865216",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "1390 passed, 1390 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit -p tsconfig.json",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint {src,apps,libs,test}/**/*.ts",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "web": {
+      "previous": "89b31d8e5f01a86268a59187bced47613ef65c26",
+      "commit": "b2ac08f547b40028a5403eaff21c6c406b34fe9b",
+      "checkedCommit": "b2ac08f547b40028a5403eaff21c6c406b34fe9b",
+      "checks": [
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "mobile": {
+      "previous": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "commit": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "checkedCommit": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "255 passed, 255 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx expo lint",
+          "passed": true
+        }
+      ],
+      "deploy": "nothing-new"
+    },
+    "desktop": {
+      "previous": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "commit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checkedCommit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checks": [],
+      "deploy": "nothing-new"
+    }
+  },
+  "commits": [
+    {
+      "repo": "server",
+      "commit": "6bf9a2d84b1f866c0b4cfc61f867c31ca7865216",
+      "message": "✨ Show members' chat activity and leaderboard with an option to hide"
+    },
+    {
+      "repo": "web",
+      "commit": "b2ac08f547b40028a5403eaff21c6c406b34fe9b",
+      "message": "✨ Add profile chat activity graph and community EXP leaderboard"
+    }
+  ],
+  "fixRounds": []
+}
