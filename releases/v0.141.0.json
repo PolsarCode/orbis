@@ -1,0 +1,88 @@
+{
+  "tag": "v0.141.0",
+  "releasedAt": "2026-12-26T02:04:17.018Z",
+  "checkedAt": "2026-12-26T02:01:19.034Z",
+  "apps": {
+    "server": {
+      "previous": "d958b82d1908bc942e7f4fe276439a7fadb92e8f",
+      "commit": "ecfc6a858acf250b8083fd369ef4eb8a3913dd84",
+      "checkedCommit": "ecfc6a858acf250b8083fd369ef4eb8a3913dd84",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "1368 passed, 1368 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit -p tsconfig.json",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint {src,apps,libs,test}/**/*.ts",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "web": {
+      "previous": "4c1b4180dc1e06a75e6d3549ef2b87e0a8c23dc8",
+      "commit": "4c1b4180dc1e06a75e6d3549ef2b87e0a8c23dc8",
+      "checkedCommit": "4c1b4180dc1e06a75e6d3549ef2b87e0a8c23dc8",
+      "checks": [
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint",
+          "passed": true
+        }
+      ],
+      "deploy": "nothing-new"
+    },
+    "mobile": {
+      "previous": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "commit": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "checkedCommit": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "255 passed, 255 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx expo lint",
+          "passed": true
+        }
+      ],
+      "deploy": "nothing-new"
+    },
+    "desktop": {
+      "previous": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "commit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checkedCommit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checks": [],
+      "deploy": "nothing-new"
+    }
+  },
+  "commits": [
+    {
+      "repo": "server",
+      "commit": "ecfc6a858acf250b8083fd369ef4eb8a3913dd84",
+      "message": "✨ Register Discord commands automatically when the bot connects"
+    }
+  ],
+  "fixRounds": []
+}
