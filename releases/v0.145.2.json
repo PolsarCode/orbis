@@ -1,0 +1,88 @@
+{
+  "tag": "v0.145.2",
+  "releasedAt": "2026-12-26T09:25:51.188Z",
+  "checkedAt": "2026-12-26T09:24:22.613Z",
+  "apps": {
+    "server": {
+      "previous": "c56ed1d4287da97ed6dcaf2aafab1433a3524114",
+      "commit": "c56ed1d4287da97ed6dcaf2aafab1433a3524114",
+      "checkedCommit": "c56ed1d4287da97ed6dcaf2aafab1433a3524114",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "1386 passed, 1386 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit -p tsconfig.json",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint {src,apps,libs,test}/**/*.ts",
+          "passed": true
+        }
+      ],
+      "deploy": "nothing-new"
+    },
+    "web": {
+      "previous": "78c5068603910e68ea4e783f36032103014616c9",
+      "commit": "34b759ddb3ed1161053263e545887aa176aa6eee",
+      "checkedCommit": "34b759ddb3ed1161053263e545887aa176aa6eee",
+      "checks": [
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "mobile": {
+      "previous": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "commit": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "checkedCommit": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "255 passed, 255 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx expo lint",
+          "passed": true
+        }
+      ],
+      "deploy": "nothing-new"
+    },
+    "desktop": {
+      "previous": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "commit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checkedCommit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checks": [],
+      "deploy": "nothing-new"
+    }
+  },
+  "commits": [
+    {
+      "repo": "web",
+      "commit": "34b759ddb3ed1161053263e545887aa176aa6eee",
+      "message": "💄 Split Discord feed and weekly charts into their own sections"
+    }
+  ],
+  "fixRounds": []
+}
