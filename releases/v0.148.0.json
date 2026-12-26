@@ -1,0 +1,93 @@
+{
+  "tag": "v0.148.0",
+  "releasedAt": "2026-12-26T10:29:56.714Z",
+  "checkedAt": "2026-12-26T10:26:18.686Z",
+  "apps": {
+    "server": {
+      "previous": "5ff95821bcc0a8f4fda2f3c6c1711013623bcf65",
+      "commit": "e9c80e726b52d446e49b1318c335ff8ac3e5b1ab",
+      "checkedCommit": "e9c80e726b52d446e49b1318c335ff8ac3e5b1ab",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "1400 passed, 1400 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit -p tsconfig.json",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint {src,apps,libs,test}/**/*.ts",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "web": {
+      "previous": "b6002f1a281a2bf34ae9b0b462a018c420350456",
+      "commit": "de39ae9e0299bbb75aeb45f35a0964f3cfd3a3ab",
+      "checkedCommit": "de39ae9e0299bbb75aeb45f35a0964f3cfd3a3ab",
+      "checks": [
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx eslint",
+          "passed": true
+        }
+      ],
+      "deploy": "deployed"
+    },
+    "mobile": {
+      "previous": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "commit": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "checkedCommit": "969a8957a1555edc31788ddcdf84f1849d1c0204",
+      "checks": [
+        {
+          "name": "tests",
+          "command": "npx jest",
+          "passed": true,
+          "summary": "255 passed, 255 total"
+        },
+        {
+          "name": "types",
+          "command": "npx tsc --noEmit",
+          "passed": true
+        },
+        {
+          "name": "lint",
+          "command": "npx expo lint",
+          "passed": true
+        }
+      ],
+      "deploy": "nothing-new"
+    },
+    "desktop": {
+      "previous": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "commit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checkedCommit": "049e7b90ba61ecf150e9550f29f5592f6e20bb09",
+      "checks": [],
+      "deploy": "nothing-new"
+    }
+  },
+  "commits": [
+    {
+      "repo": "server",
+      "commit": "e9c80e726b52d446e49b1318c335ff8ac3e5b1ab",
+      "message": "✨ Replace deleted Discord invites automatically"
+    },
+    {
+      "repo": "web",
+      "commit": "de39ae9e0299bbb75aeb45f35a0964f3cfd3a3ab",
+      "message": "🚸 Show when the Discord join invite is broken and clarify its help text"
+    }
+  ],
+  "fixRounds": []
+}
